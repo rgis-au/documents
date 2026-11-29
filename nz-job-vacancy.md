@@ -12,3 +12,4 @@ Vacancies are available in the following locations:
 |GORE|SATURDAY 27TH FEBUARY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=GORE%20SATURDAY%2027TH%20FEBUARY)|
 |PAPAMOA|SATURDAY 06TH MARCH, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=PAPAMOA%20SATURDAY%2006TH%20MARCH)|
 |BALCLUTHA|SATURDAY 06TH MARCH, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=BALCLUTHA%20SATURDAY%2006TH%20MARCH)|
+|DARGAVILLE|SATURDAY 13TH MARCH, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=DAGAVILLE%20SATURDAY%2013TH%20MARCH)|
