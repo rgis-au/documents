@@ -26,3 +26,5 @@ Vacancies are available in the following locations:
 |ROTORUA|SATURDAY 08TH MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=ROTORUA%20SATURDAY%20008TH%20MAY)|
 |SILVERDALE|SATURDAY 15TH MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=SILVERDALE%20SATURDAY%2015TH%20MAY)|
 |ASHBURTON|SATURDAY 23RD MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=ASHBURTON%20SATURDAY%2023RD%20MAY)|
+|HAMILTON|SATURDAY 29TH MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=HAMILTON%20SATURDAY%2029TH%20MAY)|
+|LEVIN|SATURDAY 29TH MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=LEVIN%20SATURDAY%2029TH%20MAY)|
