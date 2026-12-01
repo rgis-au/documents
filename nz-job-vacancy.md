@@ -24,3 +24,4 @@ Vacancies are available in the following locations:
 |MASTERTON|SATURDAY 01ST MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=MASTERTON%20SATURDAY%20001ST%20MAY)|
 |DUNEDIN SOUTH|SATURDAY 01ST MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=DUNEDIN%20SOUTH%20SATURDAY%20001ST%20MAY)|
 |ROTORUA|SATURDAY 08TH MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=ROTORUA%20SATURDAY%20008TH%20MAY)|
+|SILVERDALE|SATURDAY 15TH MAY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=SILVERDALE%20SATURDAY%2015TH%20MAY)|
