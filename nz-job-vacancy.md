@@ -2,7 +2,6 @@ Vacancies are available in the following locations:
 
 | Location | Date | Apply |
 |---|---|---|
-|LINCOLN ROAD|SATURDAY 30TH JANUARY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=LINCOLN%20ROAD%20-%20SATURDAY%2030TH%20JANUARY)|
 |WHAKATANE|SATURDAY 30TH JANUARY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=WHAKATANE%20SATURDAY%2030TH%20JANUARY)|
 |OAMARU|SATURDAY 30TH JANUARY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=OAMARU%20SATURDAY%2030TH%20JANUARY)|
 |WHANGANUI|SATURDAY 13TH FEBRUARY, 2027| [APPLY](mailto:tfaala@rgis.co.nz?subject=WHANGANUI%20SATURDAY%2013TH%20FEBRUARY)|
